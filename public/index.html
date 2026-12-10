@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Lost & Found</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Campus Lost & Found</h1>
+        <p>Help return lost items or find what you're missing.</p>
+    </header>
+
+    <main>
+        <section id="found-section">
+            <h2>I Found an Item</h2>
+            <form id="found-form">
+                <label>Your Name:</label>
+                <input type="text" id="finder-name" placeholder="e.g., Manu" required>
+            
+                <label>Phone Number:</label>
+                <input type="text" id="finder-phone" placeholder="e.g., 9876543210" required>
+            
+                <label>Where did you find it?</label>
+                <input type="text" id="found-location" placeholder="e.g., Library 2nd Floor" required>
+            
+                <label for="found-image">Upload Picture of Found Item:</label>
+                <input type="file" id="found-image" accept="image/*" required>
+                
+                <button type="submit">Submit Found Item</button>
+            </form>
+        </section>
+
+        <hr>
+
+        <section id="lost-section">
+            <h2>I Lost an Item</h2>
+            <form id="lost-form">
+                <label for="lost-image">Upload Picture of Your Lost Item:</label>
+                <input type="file" id="lost-image" accept="image/*" required>
+                <button type="submit">Search for Matches</button>
+            </form>
+            
+            <div id="results-container"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
