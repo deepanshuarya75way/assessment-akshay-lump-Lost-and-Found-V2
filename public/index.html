@@ -1,4 +1,135 @@
+
 <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Lost & Found</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Campus Lost & Found</h1>
+        <p>Help return lost items or find what you're missing.</p>
+        <p class="privacy-note">🔒 Secure item verification protects your belongings.</p>
+    </header>
+
+    <main>
+
+        <!-- FOUND ITEM SECTION -->
+        <section id="found-section">
+            <h2>I Found an Item</h2>
+
+            <form id="found-form">
+
+                <label for="finder-name">Your Name:</label>
+                <input type="text" id="finder-name"
+                    placeholder="e.g., Manu" required>
+
+                <label for="finder-phone">Phone Number:</label>
+                <input type="tel" id="finder-phone"
+                    placeholder="Enter your phone number" required>
+
+                <label for="found-location">Where did you find it?</label>
+                <input type="text" id="found-location"
+                    placeholder="e.g., Library 2nd Floor" required>
+
+                <label for="found-image">Upload Picture of Found Item:</label>
+                <input type="file" id="found-image"
+                    accept="image/*" required>
+
+                <div class="verification-setup">
+                    <h3>🔐 Owner Verification Details</h3>
+
+                    <p class="help-text">
+                        Create a question that only the genuine owner
+                        of the item is likely to answer.
+                    </p>
+
+                    <label for="verification-question">
+                        Verification Question:
+                    </label>
+
+                    <input
+                        type="text"
+                        id="verification-question"
+                        placeholder="e.g., What sticker is on the laptop?"
+                        maxlength="200"
+                        required
+                    >
+
+                    <label for="verification-answer">
+                        Expected Answer (Private):
+                    </label>
+
+                    <input
+                        type="password"
+                        id="verification-answer"
+                        placeholder="Enter the correct answer"
+                        maxlength="200"
+                        required
+                    >
+
+                    <label for="verification-hint">
+                        Optional Hint (Private):
+                    </label>
+
+                    <input
+                        type="text"
+                        id="verification-hint"
+                        placeholder="e.g., Look near the keyboard"
+                        maxlength="200"
+                    >
+
+                    <p class="privacy-note">
+                        Your answer and hint will never be displayed
+                        to people searching for your item.
+                    </p>
+                </div>
+
+                <button type="submit" id="found-submit">
+                    Submit Found Item
+                </button>
+
+            </form>
+        </section>
+
+        <hr>
+
+        <!-- LOST ITEM SECTION -->
+        <section id="lost-section">
+
+            <h2>I Lost an Item</h2>
+
+            <form id="lost-form">
+
+                <label for="lost-image">
+                    Upload Picture of Your Lost Item:
+                </label>
+
+                <input type="file" id="lost-image"
+                    accept="image/*" required>
+
+                <button type="submit" id="lost-submit">
+                    Search for Matches
+                </button>
+
+            </form>
+
+            <div id="results-container" aria-live="polite"></div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+
+<!-- <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -48,4 +179,4 @@
 
     <script src="script.js"></script>
 </body>
-</html>
+</html> -->
